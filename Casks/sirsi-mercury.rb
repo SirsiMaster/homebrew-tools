@@ -1,11 +1,12 @@
 cask "sirsi-mercury" do
-  version "1.4.11"
-  sha256 "c5ccc319deaef4dbf890a413d1a790b89f1d647fb219babf84e46a850ada0971"
+  version "1.4.12"
+  sha256 "0c1f15b474983098563781d241ffc52703541a30b0cf7dae73b2e2495653465c"
 
-  url "https://github.com/SirsiMaster/sirsi-mercury/releases/download/v#{version}/sirsi-mercury-#{version}.pkg"
+  # Public, release-only repo (no source): downloads need no GitHub login.
+  url "https://github.com/SirsiMaster/sirsi-mercury-releases/releases/download/v#{version}/sirsi-mercury-#{version}.pkg"
   name "Sirsi Mercury"
   desc "Thunderbolt transport, RDMA pool daemons and menu bar helper"
-  homepage "https://github.com/SirsiMaster/sirsi-mercury"
+  homepage "https://github.com/SirsiMaster/sirsi-mercury-releases"
 
   depends_on arch: :arm64
   depends_on macos: :golden_gate
