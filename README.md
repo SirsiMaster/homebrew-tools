@@ -29,6 +29,7 @@ brew install --cask sirsi-pantheon
 | Cask | Description |
 |------|-------------|
 | `sirsi-pantheon` | DevOps intelligence platform — menu bar monitor + CLI (macOS `.app`) |
+| `sirsi-mercury` | Thunderbolt transport + RDMA pool daemons — Mercury's signed `.pkg` (macOS 27+, needs Mercury's release to be publicly downloadable) |
 
 ## About
 
