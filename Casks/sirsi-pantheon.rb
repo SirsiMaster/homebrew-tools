@@ -1,6 +1,6 @@
 cask "sirsi-pantheon" do
-  version "0.24.215"
-  sha256 "736b76bc8e846cf314411dfe4e2b77b8f1f5ff7fb0f9954b8fc728fb4e9eef12"
+  version "0.24.216"
+  sha256 "cc159bad503bb8a46740c82731760d2deea79a1ab785cc0881421af4d5a52211"
 
   depends_on arch: :arm64
   depends_on macos: :ventura
