@@ -1,6 +1,6 @@
 cask "sirsi-mercury" do
-  version "1.4.23"
-  sha256 "51f0a1add4a1b3720287bbafad17005a89d3b7cebc38571d01230b9fd6e2c502"
+  version "1.4.24"
+  sha256 "8656d17c5f1fb3d8233556b077b565cf2461015c9c0ae8ac4533f0e4f40a8238"
 
   # Public, release-only repo (no source): downloads need no GitHub login.
   url "https://github.com/SirsiMaster/sirsi-mercury-releases/releases/download/v#{version}/sirsi-mercury-#{version}.pkg"
